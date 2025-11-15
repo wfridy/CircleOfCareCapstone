@@ -16,7 +16,7 @@
 	// "forwardPorts": [],
 
 	// Use 'postCreateCommand' to run commands after the container is created.
-		"postCreateCommand": "pip install --upgrade pip && pip install google-adk ipython jupyter",
+		"postCreateCommand": "pip install --upgrade pip && pip install google-adk google-adk[eval] ipython jupyter",
 
 		// Configure tool-specific properties.
 		"customizations": {

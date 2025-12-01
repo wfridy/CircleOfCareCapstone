@@ -1,4 +1,4 @@
 .env
-
+.DS_Store
 google-cloud-sdk
 gen-lang-client-0568331486-e639b61ceb82.json

@@ -34,6 +34,7 @@ For a detailed technical and design overview, see:
 - [Project Writeup](scenarioLogs/LogFromScenario4.md)
 
 ## Diagram
+```mermaid
 flowchart TD
     %% Define Styles
     classDef actor fill:#f9f,stroke:#333,stroke-width:2px;
@@ -95,6 +96,7 @@ flowchart TD
     
     %% Memory Access
     Watchdog <-->|Compare Day 1 vs Day 2| Memory
+```
 
 ## License
 See the `google-cloud-sdk/LICENSE` for SDK licensing details.

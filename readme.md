@@ -14,6 +14,7 @@ Circle of Care is an AI-driven family care coordination platform designed to sup
 ## Competition Details
 This project was developed for the Kaggle Agents Intensive Capstone Competition:
 - [Agents Intensive Capstone Project on Kaggle](https://www.kaggle.com/competitions/agents-intensive-capstone-project)
+- [Circle of Care Capstone Submission Writeup](https://www.kaggle.com/competitions/agents-intensive-capstone-project/writeups/circle-of-care)
 
 The challenge focused on building robust, multi-agent systems to address real-world care scenarios, emphasizing safety, engagement, and automation.
 
@@ -34,4 +35,7 @@ For a detailed technical and design overview, see:
 
 ## License
 See the `google-cloud-sdk/LICENSE` for SDK licensing details.
+
+---
+For questions or contributions, please open an issue or contact the project owner.
 

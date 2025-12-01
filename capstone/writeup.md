@@ -8,7 +8,7 @@ We built **Circle of Care** to solve this. It is not just another portal to chec
 
 ### Why agents? -- Why are agents the right solution to this problem
 
-Traditional software is reactive—it waits for a user to log in and query a database. However, the reality of elder care in America is one of fragmentation and resource constraints. Services provided by different carriers, programs, grants, and facilities do not necessarily put their information in the same system, and these systems are frequently not linked. Consequently, critical details often fall through the cracks. Furthermore, many elderly people cannot afford quality full-time care or a dedicated team to manage their complex needs.
+The reality of elder care in America is one of fragmentation and resource constraints. Services provided by different carriers, programs, grants, and facilities do not necessarily put their information in the same system, and these systems are frequently not linked. Consequently, critical details often fall through the cracks. Furthermore, many elderly people cannot afford quality full-time care or a dedicated team to manage their complex needs.
 
 Agents are the right solution because they act as an **intelligent, proactive safety net** that empowers families:
 
